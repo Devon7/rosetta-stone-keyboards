@@ -1,0 +1,8 @@
+# ~/Keyboard/.gitignore for Rosetta Stone Keyboards
+
+# Emacs backups, auto-saves, locks
+*~
+\#*\#
+.\#*
+
+# end ~/Keyboard/.gitignore

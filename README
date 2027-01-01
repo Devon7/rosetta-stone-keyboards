@@ -1,0 +1,78 @@
+Rosetta Stone - easy typing
+
+A userscript for writing practice at https://totale.RosettaStone.com
+
+Tab key for Play/Pause
+Show/Hide the screen keyboard (shrink/enlarge lesson)
+More input methods, e.g.,
+    REPEAT	 EEE → é
+	DIGIT	 MA3 → mǎ, HAO3 → hǎo, VOCE2 → você
+	CHORD	 while holding E tap 3 → ě
+	     	 while holding E tap other hand home row ring finger → ě
+	SCREEN	 the original input method per user course preference
+
+Not affiliated with or endorsed by Rosetta Stone.
+"Rosetta Stone" is a trademark of its owner,
+used here only to say which site the script works on.
+This is my gift to all my fellow Rosetta Stone fans.
+
+INSTALL
+
+1. Install a userscript manager in your browser, one of:
+	Greasemonkey†	https://addons.mozilla.org/firefox/addon/greasemonkey
+	Violentmonkey‡	https://ViolentMonkey.github.io
+	† Firefox
+	‡ Chrome-based browsers
+
+2. Open rosetta-easy-typing.user.js
+     https://raw.githubusercontent.com/USERNAME/rosetta-easy-typing/main/rosetta-easy-typing.user.js
+   Your userscript manager offers to install it.
+
+3. Reload any open lesson.
+
+USAGE
+
+Two buttons appear on the bottom strip, left of the score button, when appropriate.
+
+Keyboard button
+	show keyboard (plain keyboard icon)
+	hide keyboard (crossed out keyboard icon)
+
+Mode button
+	 Repeat 	repeat same letter to cycle through accents
+	 Digit* 	type a digit after the word
+	 Chord* 	hold down letter, tap accent with other hand
+     Screen 	the original keyboard
+  Hover for instructions.
+  Grayed out where the original input methods suffice,
+   e.g., English, Arabic, Hebrew, Korean, ...
+  Some languages, e.g., Vietnamese, have several original input methods:
+  Upper right gear menu > Settings > Course > Keyboard layout > ...
+  * The other hand index/middle/ring/pinky fingers (on the home row)
+    also get accents 1/2/3/4 and may be easier to type.
+
+SETTINGS
+
+Useful constants near the top of the script:
+	LANGUAGES (accent tables per course)
+	CHORD_KEYS
+	PLAY_KEYS
+	HINT_DELAY
+	FIRST_MODE
+
+Mac accent popup
+
+If holding a key brings up the macOS accent menu,
+ignore it or turn off press-and-hold in FireFox:
+	$ defaults write org.mozilla.firefox ApplePressAndHoldEnabled -bool false
+
+REPORT BUGS & REQUEST FEATURES
+
+Open an issue at https://github.com/USERNAME/rosetta-easy-typing/issues/new/choose
+Please give the script version (the first line of the mode button's tooltip),
+your browser and userscript manager, the course and exercise,
+the keys you pressed, what happened and what you expected.
+
+LICENSE
+
+GNU General Public License v3.0 or later.
